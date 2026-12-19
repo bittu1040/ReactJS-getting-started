@@ -1,7 +1,16 @@
 import './App.css'
+import Header from './components/Header'
+import MainContent from './components/MainContent'
+import Footer from './components/Footer'
 
 function App() {
-  return <h1>Hello React!</h1>
+  return (
+    <div className="app-shell">
+      <Header />
+      <MainContent />
+      <Footer />
+    </div>
+  )
 }
 
 export default App
