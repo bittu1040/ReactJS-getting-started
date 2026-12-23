@@ -2,14 +2,17 @@ import './App.css'
 import Header from './components/Header'
 import MainContent from './components/MainContent'
 import Footer from './components/Footer'
+import UserProvider from './context/UserProvider'
 
 function App() {
   return (
-    <div className="app-shell">
-      <Header />
-      <MainContent />
-      <Footer />
-    </div>
+    <UserProvider>
+      <div className="app-shell">
+        <Header />
+        <MainContent />
+        <Footer />
+      </div>
+    </UserProvider>
   )
 }
 

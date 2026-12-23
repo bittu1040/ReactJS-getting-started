@@ -1,4 +1,9 @@
+import { useContext } from 'react'
+import { UserContext } from '../context/UserContext'
+
 function Navigation() {
+  const { username } = useContext(UserContext)
+
   return (
     <div className="collapse navbar-collapse" id="main-navigation">
       <ul className="navbar-nav ms-auto">
@@ -23,6 +28,9 @@ function Navigation() {
           </a>
         </li>
       </ul>
+      <span className="navbar-text text-white ms-lg-3">
+        Welcome, {username}
+      </span>
     </div>
   )
 }
